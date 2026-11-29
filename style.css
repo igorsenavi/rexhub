@@ -57,8 +57,8 @@ figcaption{font-size:.875rem;margin-top:14px}
 
 .sobre{padding:96px 0}
 .sobre-grade{display:grid;grid-template-columns:240px 1fr;gap:64px;align-items:center}
-.sobre p{max-width:34em;margin-top:10px;font-size:1.15rem}
-.sobre b{color:var(--grafite)}
+.motivos{max-width:36em}
+.motivos>div:last-child{border:0;padding-bottom:0}
 
 footer{background:var(--grafite);color:#C9CDD4;padding:44px 0}
 .rodape{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
