@@ -1,0 +1,80 @@
+:root{--grafite:#1E2229;--ambar:#F2A31B;--branco:#fff;--nevoa:#F1F2F4;--texto:#4A505B;--fc:#C20256;--fc-escuro:#120F20;--pt:#106B68}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--texto);background:var(--branco)}
+img{max-width:100%;display:block}
+.caixa{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3,dt,strong{color:var(--grafite);line-height:1.15}
+h1{font-size:clamp(2.5rem,7vw,5rem);font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;text-wrap:balance;margin-bottom:16px}
+a:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+section[id]{scroll-margin-top:72px}
+
+.topo{position:sticky;top:0;z-index:10;background:var(--grafite)}
+.topo-linha{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap;padding-block:10px}
+.marca img{width:136px}
+nav{display:flex;gap:24px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 0}
+nav a:hover{color:var(--ambar)}
+
+.abertura{background:var(--grafite);padding:72px 0 80px;overflow:hidden}
+.abertura .caixa{position:relative}
+.abertura h1{color:#fff;max-width:11.5em;position:relative}
+.chamada{color:#C9CDD4;font-size:1.2rem;max-width:34em;margin-top:22px;position:relative}
+.r-gigante{position:absolute;right:0;top:6px;width:330px}
+.portas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;position:relative}
+.porta{display:flex;flex-direction:column;gap:8px;padding:28px;border-radius:6px 28px 6px 6px;text-decoration:none;color:#fff;transition:transform .15s}
+.porta:hover{transform:translateY(-3px)}
+.porta strong{color:#fff;font-size:1.45rem;font-weight:800}
+.porta span{text-decoration:underline;text-underline-offset:4px}
+.porta-fc{background:var(--fc)}
+.porta-pt{background:var(--pt)}
+
+.produto{padding:96px 0}
+.logo-produto{height:44px;width:auto;margin-bottom:28px}
+.produto-topo{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.fc{background:var(--nevoa)}
+.botao{display:inline-block;margin-top:28px;background:var(--fc);color:#fff;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:8px}
+.botao:hover{background:var(--fc-escuro)}
+dl>div{padding:16px 0;border-bottom:1px solid #D6D9DE}
+dl>div:first-child{padding-top:0}
+dt{font-weight:800;font-size:1.15rem;margin-bottom:2px}
+figure{margin-top:64px}
+.telas{display:grid;grid-template-columns:1040fr 300fr;gap:20px;align-items:end}
+.telas img{height:auto;width:100%;border-radius:12px;border:1px solid #D6D9DE;background:#fff}
+figcaption{font-size:.875rem;margin-top:14px}
+
+.pt{background:var(--pt);color:#E3F1EF}
+.pt h2,.pt h3{color:#fff}
+.pt .logo-produto{height:88px}
+.pt-grade{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.selo{display:inline-block;background:var(--ambar);color:var(--grafite);font-weight:800;padding:5px 14px;border-radius:99px;margin-bottom:18px}
+.planejado{background:#fff;color:var(--grafite);border-radius:6px 28px 6px 6px;padding:32px}
+.planejado h3{color:var(--grafite);font-size:1.3rem;margin-bottom:8px}
+.planejado ul{list-style:none}
+.planejado li{padding:13px 0;border-bottom:1px solid #E1E4E8}
+.planejado li:last-child{border:0;padding-bottom:0}
+
+.sobre{padding:96px 0}
+.sobre-grade{display:grid;grid-template-columns:240px 1fr;gap:64px;align-items:center}
+.sobre p{max-width:34em;margin-top:10px;font-size:1.15rem}
+.sobre b{color:var(--grafite)}
+
+footer{background:var(--grafite);color:#C9CDD4;padding:44px 0}
+.rodape{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.rodape img{width:130px}
+.rodape p:last-child{margin-left:auto;font-size:.9rem}
+
+@media (max-width:860px){
+  .produto-topo,.pt-grade,.sobre-grade,.portas{grid-template-columns:1fr;gap:36px}
+  .portas{gap:12px;margin-top:40px}
+  .produto,.sobre{padding:64px 0}
+  .abertura{padding:40px 0 48px}
+  .r-gigante{position:static;width:120px;margin-bottom:24px}
+  .sobre-grade>img{width:130px}
+  .telas{grid-template-columns:1fr}
+  .tela-cel{max-width:260px;margin-inline:auto}
+  .rodape p:last-child{margin-left:0;width:100%}
+}
+@media (max-width:420px){nav{gap:20px}.topo-linha{justify-content:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.porta{transition:none}.porta:hover{transform:none}}
