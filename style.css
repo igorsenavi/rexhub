@@ -22,20 +22,24 @@ nav a:hover{color:var(--ambar)}
 .abertura h1{color:#fff;max-width:11.5em;position:relative}
 .chamada{color:#C9CDD4;font-size:1.2rem;max-width:34em;margin-top:22px;position:relative}
 .r-gigante{position:absolute;right:0;top:6px;width:330px}
-.portas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;position:relative}
-.porta{display:flex;flex-direction:column;gap:8px;padding:28px;border-radius:6px 28px 6px 6px;text-decoration:none;color:#fff;transition:transform .15s}
-.porta:hover{transform:translateY(-3px)}
-.porta strong{color:#fff;font-size:1.45rem;font-weight:800}
-.porta span{text-decoration:underline;text-underline-offset:4px}
-.porta-fc{background:var(--fc)}
-.porta-pt{background:var(--pt)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;position:relative}
+.acao{color:#fff;border:2px solid #fff;border-radius:8px;padding:13px 26px;font-weight:800;text-decoration:none}
+.acao-cheia{background:var(--ambar);border-color:var(--ambar);color:var(--grafite)}
+
+.servicos{padding:96px 0}
+.servicos ul{list-style:none;margin-top:24px;border-top:3px solid var(--grafite)}
+.servicos li{display:grid;grid-template-columns:1fr 1fr;gap:12px 64px;padding:28px 0;border-bottom:1px solid #D6D9DE;align-items:baseline}
+.servicos h3{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.01em}
+
+.intro{font-size:1.15rem;margin-bottom:56px}
+article h3{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800}
+.feito{margin-top:14px;font-weight:600}
+.visitar{display:inline-block;margin-top:18px;color:var(--fc);font-weight:800;text-underline-offset:4px}
 
 .produto{padding:96px 0}
 .logo-produto{height:44px;width:auto;margin-bottom:28px}
 .produto-topo{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
 .fc{background:var(--nevoa)}
-.botao{display:inline-block;margin-top:28px;background:var(--fc);color:#fff;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:8px}
-.botao:hover{background:var(--fc-escuro)}
 dl>div{padding:16px 0;border-bottom:1px solid #D6D9DE}
 dl>div:first-child{padding-top:0}
 dt{font-weight:800;font-size:1.15rem;margin-bottom:2px}
@@ -46,14 +50,10 @@ figcaption{font-size:.875rem;margin-top:14px}
 
 .pt{background:var(--pt);color:#E3F1EF}
 .pt h2,.pt h3{color:#fff}
-.pt .logo-produto{height:88px}
+.pt .logo-produto{height:auto;width:min(340px,100%);margin:0}
+.pt h3{color:#fff;margin-bottom:12px}
 .pt-grade{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
 .selo{display:inline-block;background:var(--ambar);color:var(--grafite);font-weight:800;padding:5px 14px;border-radius:99px;margin-bottom:18px}
-.planejado{background:#fff;color:var(--grafite);border-radius:6px 28px 6px 6px;padding:32px}
-.planejado h3{color:var(--grafite);font-size:1.3rem;margin-bottom:8px}
-.planejado ul{list-style:none}
-.planejado li{padding:13px 0;border-bottom:1px solid #E1E4E8}
-.planejado li:last-child{border:0;padding-bottom:0}
 
 .sobre{padding:96px 0}
 .sobre-grade{display:grid;grid-template-columns:240px 1fr;gap:64px;align-items:center}
@@ -66,9 +66,9 @@ footer{background:var(--grafite);color:#C9CDD4;padding:44px 0}
 .rodape p:last-child{margin-left:auto;font-size:.9rem}
 
 @media (max-width:860px){
-  .produto-topo,.pt-grade,.sobre-grade,.portas{grid-template-columns:1fr;gap:36px}
-  .portas{gap:12px;margin-top:40px}
-  .produto,.sobre{padding:64px 0}
+  .produto-topo,.pt-grade,.sobre-grade,.servicos li{grid-template-columns:1fr;gap:36px}
+  .servicos li{gap:8px;padding:22px 0}
+  .produto,.sobre,.servicos{padding:64px 0}
   .abertura{padding:40px 0 48px}
   .r-gigante{position:static;width:120px;margin-bottom:24px}
   .sobre-grade>img{width:130px}
@@ -77,4 +77,4 @@ footer{background:var(--grafite);color:#C9CDD4;padding:44px 0}
   .rodape p:last-child{margin-left:0;width:100%}
 }
 @media (max-width:420px){nav{gap:20px}.topo-linha{justify-content:center}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.porta{transition:none}.porta:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
