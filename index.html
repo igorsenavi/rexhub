@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,81 +29,82 @@
 
 <main id="inicio">
   <section class="abertura">
-    <div class="caixa">
-      <img class="r-gigante" src="assets/r-ambar.svg" alt="">
-      <h1>Tecnologia para pequenos negócios</h1>
-      <p class="chamada">Criamos sistemas, páginas e marcas para o seu negócio se apresentar melhor e organizar a rotina.</p>
-      <div class="acoes">
-        <a class="acao acao-cheia" href="#servicos">Ver serviços</a>
-        <a class="acao" href="#portfolio">Ver portfólio</a>
+    <div class="caixa abertura-grade">
+      <div>
+        <h1>Tecnologia para pequenos negócios</h1>
+        <p>Criamos sistemas, páginas e marcas para o seu negócio se apresentar melhor e organizar a rotina.</p>
+        <div class="acoes">
+          <a class="acao acao-cheia" href="#servicos">Ver serviços</a>
+          <a class="acao" href="#portfolio">Ver portfólio</a>
+        </div>
+      </div>
+      <div class="vitrine">
+        <div class="janela">
+          <div class="barra" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/folhacerta-pedidos.jpg" width="1040" height="720" alt="Tela de pedidos do sistema FolhaCerta">
+        </div>
+        <img class="celular" src="assets/folhacerta-pdv.jpg" width="432" height="768" alt="PDV do FolhaCerta no celular">
       </div>
     </div>
   </section>
 
-  <section class="servicos" id="servicos">
+  <section class="secao" id="servicos">
     <div class="caixa">
-      <h2>O que fazemos</h2>
-      <ul>
-        <li><h3>Sistemas de gestão sob medida</h3><p>Um sistema planejado a partir da rotina do seu negócio, para organizar pedidos, atendimentos, vendas ou o que você precisa controlar.</p></li>
-        <li><h3>Sites e páginas</h3><p>Páginas para apresentar o seu negócio, o que você faz e o seu trabalho.</p></li>
-        <li><h3>Lojas online</h3><p>Um espaço para mostrar os seus produtos e receber pedidos pela internet.</p></li>
-        <li><h3>Páginas de agendamento</h3><p>Para quem trabalha com hora marcada: o cliente escolhe o serviço e o horário pela internet.</p></li>
-        <li><h3>Identidade visual</h3><p>Logo e cores para a sua marca ser reconhecida em todos os lugares.</p></li>
+      <ul class="servicos">
+        <li class="titulo"><h2>O que fazemos</h2><p>Da marca ao sistema, para o seu negócio.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="10" rx="1.5"/><rect x="13" y="3" width="8" height="6" rx="1.5"/><rect x="13" y="11" width="8" height="10" rx="1.5"/><rect x="3" y="15" width="8" height="6" rx="1.5"/></svg><h3>Sistemas de gestão sob medida</h3><p>Um sistema planejado a partir da rotina do seu negócio, para organizar pedidos, atendimentos, vendas ou o que você precisa controlar.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg><h3>Sites e páginas</h3><p>Páginas para apresentar o seu negócio, o que você faz e o seu trabalho.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><h3>Lojas online</h3><p>Um espaço para mostrar os seus produtos e receber pedidos pela internet.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8.5 15.5l2.5 2.5 4.5-4.5"/></svg><h3>Páginas de agendamento</h3><p>Para quem trabalha com hora marcada: o cliente escolhe o serviço e o horário pela internet.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.5-1L19 8.5 15.5 5 5 15.500 4 20z"/><path d="M13.5 7l3.5 3.5"/></svg><h3>Identidade visual</h3><p>Logo e cores para a sua marca ser reconhecida em todos os lugares.</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="produto fc" id="portfolio">
+  <section class="secao portfolio" id="portfolio">
     <div class="caixa">
-      <h2>Portfólio</h2>
-      <p class="intro">Projetos que mostram o nosso trabalho.</p>
-      <article id="folhacerta">
-        <div class="produto-topo">
-          <div>
-            <img class="logo-produto" src="assets/folhacerta.svg" alt="FolhaCerta">
-            <h3>Sistema de gestão para gráficas e personalizados</h3>
-          </div>
-          <div>
-            <p>O projeto reúne loja online, PDV, orçamentos, pedidos, agenda de entregas e financeiro em um só lugar.</p>
-            <p class="feito">Neste projeto: sistema de gestão e loja online.</p>
-            <a class="visitar" href="https://sistemafolhacerta.com.br" target="_blank" rel="noopener">Visitar o site do FolhaCerta</a>
-          </div>
+      <div class="cabeca"><h2>Portfólio</h2><p>Projetos que mostram o nosso trabalho.</p></div>
+
+      <article class="projeto" id="folhacerta">
+        <div class="projeto-texto">
+          <img class="logo-fc" src="assets/folhacerta.svg" alt="FolhaCerta">
+          <h3>Sistema de gestão para gráficas e personalizados</h3>
+          <p>O projeto reúne loja online, PDV, orçamentos, pedidos, agenda de entregas e financeiro em um só lugar.</p>
+          <dl><div><dt>Entrega</dt><dd>Sistema de gestão e loja online</dd></div></dl>
+          <a class="visitar" href="https://sistemafolhacerta.com.br" target="_blank" rel="noopener">Visitar o site do FolhaCerta</a>
         </div>
-        <figure>
-          <div class="telas">
-            <img class="tela-pc" src="assets/folhacerta-pedidos.jpg" width="1040" height="720" loading="lazy" alt="Tela de pedidos do FolhaCerta, com status, valor, custo e lucro">
-            <img class="tela-cel" src="assets/folhacerta-pdv.jpg" width="432" height="768" loading="lazy" alt="PDV do FolhaCerta no celular">
-          </div>
-          <figcaption>Telas do FolhaCerta em uma loja de demonstração, com dados fictícios.</figcaption>
+        <figure class="projeto-visual">
+          <img src="assets/folhacerta-resultados.jpg" width="1018" height="445" loading="lazy" alt="Painel de análise de vendas do FolhaCerta">
+          <figcaption>Loja de demonstração, com dados fictícios.</figcaption>
         </figure>
+      </article>
+
+      <article class="projeto" id="pontual">
+        <div class="projeto-texto">
+          <p class="estado">Em desenvolvimento</p>
+          <h3>Sistema de gestão para quem trabalha com hora marcada</h3>
+          <p>Projeto voltado a salões, barbearias, estética e outros serviços, com agenda por profissional, agendamento online e controle financeiro previstos.</p>
+          <dl>
+            <div><dt>Pronto</dt><dd>Marca</dd></div>
+            <div><dt>Em andamento</dt><dd>Sistema e páginas de agendamento</dd></div>
+          </dl>
+        </div>
+        <div class="projeto-visual marca-pontual">
+          <img src="assets/pontual-branca.svg" alt="Marca Pontual Sistema de Gestão">
+        </div>
       </article>
     </div>
   </section>
 
-  <section class="produto pt" id="pontual">
-    <article class="caixa pt-grade">
-      <img class="logo-produto" src="assets/pontual-branca.svg" alt="Pontual Sistema de Gestão">
-      <div>
-        <p class="selo">Em desenvolvimento</p>
-        <h3>Sistema de gestão para quem trabalha com hora marcada</h3>
-        <p>Projeto voltado a salões, barbearias, estética e outros serviços, com agenda por profissional, agendamento online e controle financeiro previstos.</p>
-        <p class="feito">Neste projeto: marca criada; sistema e páginas de agendamento em desenvolvimento.</p>
-      </div>
-    </article>
-  </section>
-
-  <section class="sobre" id="por-que">
-    <div class="caixa sobre-grade">
-      <img src="assets/r.svg" alt="">
-      <div>
-        <h2>Por que escolher a Rex</h2>
-        <dl class="motivos">
-          <div><dt>Feito para o seu tipo de negócio</dt><dd>O projeto parte da sua rotina e do que o seu público precisa.</dd></div>
-          <div><dt>Da marca ao sistema</dt><dd>Identidade visual, site, loja, agendamento e gestão com o mesmo parceiro.</dd></div>
-          <div><dt>Pensado para celular e computador</dt><dd>Páginas e sistemas criados para a web.</dd></div>
-          <div><dt>Conversa com quem faz</dt><dd>Você fala direto com quem desenvolve o seu projeto.</dd></div>
-        </dl>
-      </div>
+  <section class="secao porque" id="por-que">
+    <div class="caixa">
+      <div class="cabeca"><h2>Por que escolher a Rex</h2></div>
+      <ul>
+        <li><h3>Feito para o seu tipo de negócio</h3><p>O projeto parte da sua rotina e do que o seu público precisa.</p></li>
+        <li><h3>Da marca ao sistema</h3><p>Identidade visual, site, loja, agendamento e gestão com o mesmo parceiro.</p></li>
+        <li><h3>Pensado para celular e computador</h3><p>Páginas e sistemas criados para a web.</p></li>
+        <li><h3>Conversa com quem faz</h3><p>Você fala direto com quem desenvolve o seu projeto.</p></li>
+      </ul>
     </div>
   </section>
   <!-- CONTATO: quando houver WhatsApp, e-mail ou Instagram, a seção entra aqui -->
